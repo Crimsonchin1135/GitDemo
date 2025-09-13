@@ -14,4 +14,7 @@ git log list of commits
 clear clears screen
 git add -A  adds all to index
 git branch list of branches
-git checkout -b checks out a branch
+git checkout <branch> checks out branch
+git checkout -b <branch> checks out and creates a branch
+git merge <branch> murges branch with current branch
+
