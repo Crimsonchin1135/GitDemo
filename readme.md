@@ -1,3 +1,11 @@
+# hellow world 
+
+# work flows
+
+standard commit prosses
+edit file(s) -> add to stage -> commit
+
+## commands
 git init creates empty git repository
 create a .gitignore file for files you want to ignore
 git add adds it to the index
